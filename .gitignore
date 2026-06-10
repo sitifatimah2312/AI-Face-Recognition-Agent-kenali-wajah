@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.so
+*.egg
+
+# Environments
+venv/
+.venv/
+env/
+.env*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data
+data/known_faces/*
+!data/known_faces/.gitkeep
+
+# Models
+models/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
